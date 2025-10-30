@@ -1,0 +1,16 @@
+node node_modules\\react-scripts\\bin\\react-scripts.js start
+
+
+
+
+deploy link
+
+
+https://healthaiapp-8cfac.web.app/
+
+
+
+
+
+start from node_modules
+becouse normal is not working with npm
