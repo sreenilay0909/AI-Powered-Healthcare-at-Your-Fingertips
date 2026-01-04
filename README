@@ -99,3 +99,7 @@ It should not be used as a substitute for professional medical advice, diagnosis
 ## Author
 
 Developed as an AI-based healthcare solution project.
+
+
+
+to run-----node node_modules\\react-scripts\\bin\\react-scripts.js start
